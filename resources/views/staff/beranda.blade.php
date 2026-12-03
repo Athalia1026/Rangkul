@@ -543,10 +543,7 @@
             document.querySelectorAll('.proof-empty-row, .disbursement-empty-row, .transfer-empty-row').forEach(row => row.classList.remove('hidden'));
         }
 
-        // ==========================
         // DATA DARI API
-        // ==========================
-
         const { request, formatRupiah, escapeHtml } = window.RangkulAdmin;
         const DETAIL_ORGANISASI_URL = @json(route('staff.pengajuandanauser', ['organization' => '__ID__']));
         const DETAIL_BUKTI_URL = @json(route('staff.ajuanpencairandana', ['proof' => '__ID__']));

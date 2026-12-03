@@ -150,37 +150,14 @@
 
                 <tr class="text-sm font-bold text-gray-800 text-center">
 
-                    <th class="px-4 py-4 font-semibold">
-                        No.
-                    </th>
-
-                    <th class="px-4 py-4 font-semibold">
-                        Tanggal Transaksi
-                    </th>
-
-                    <th class="px-4 py-4 font-semibold">
-                        Nama Donatur
-                    </th>
-
-                    <th class="px-4 py-4 font-semibold">
-                        Organisasi
-                    </th>
-
-                    <th class="px-4 py-4 font-semibold">
-                        Nominal
-                    </th>
-
-                    <th class="px-4 py-4 font-semibold">
-                        Metode
-                    </th>
-
-                    <th class="px-4 py-4 font-semibold">
-                        Status
-                    </th>
-
-                    <th class="px-4 py-4 font-semibold">
-                        Aksi
-                    </th>
+                    <th class="px-4 py-4 font-semibold"> No. </th>
+                    <th class="px-4 py-4 font-semibold"> Tanggal Transaksi </th>
+                    <th class="px-4 py-4 font-semibold"> Nama Donatur </th>
+                    <th class="px-4 py-4 font-semibold"> Organisasi </th>
+                    <th class="px-4 py-4 font-semibold"> Nominal </th>
+                    <th class="px-4 py-4 font-semibold"> Metode </th>
+                    <th class="px-4 py-4 font-semibold"> Status </th>
+                    <th class="px-4 py-4 font-semibold"> Aksi </th>
 
                 </tr>
 
@@ -207,10 +184,11 @@
 <!-- POPUP DETAIL TRANSAKSI -->
 <div
     id="detailModal"
-    class="fixed inset-0 bg-black/40 flex items-center justify-center z-50 hidden"
+    class="fixed inset-0 bg-black/40 z-50 hidden"
 >
 
-    <div class="bg-white w-[610px] rounded-xl shadow-xl p-7 relative">
+    <div class="flex items-center justify-center min-h-full">
+        <div class="bg-white w-[610px] rounded-xl shadow-xl p-7 relative">
 
         <!-- KEMBALI -->
         <button
@@ -305,6 +283,8 @@
 
     </div>
 
+    </div>
+
 </div>
 
 
@@ -317,10 +297,7 @@
             const filterStatus = document.getElementById("filterStatus");
             const searchInput = document.getElementById("searchInput");
 
-            // ==============================
             // DATA TRANSAKSI
-            // ==============================
-
             function barisKosong(pesan) {
                 return `
                     <tr data-kosong>
@@ -408,10 +385,7 @@
             }
 
 
-            // ==============================
             // BUKA DETAIL TRANSAKSI
-            // ==============================
-
             function isiDetail(data) {
 
                 document.getElementById("detailId").textContent = data.id;
@@ -491,10 +465,7 @@
                 }
 
 
-                // ==============================
                 // 3 GAMBAR ATAU KURANG
-                // ==============================
-
                 if (gambar.length <= 3) {
 
                     gambar.forEach(function(bukti) {
@@ -506,20 +477,13 @@
                 }
 
 
-                // ==============================
-                // LEBIH DARI 3 GAMBAR
-                // ==============================
-
-                // Tampilkan gambar pertama dan kedua
+                // LEBIH DARI 3 GAMBAR, Tampilkan gambar pertama dan kedua
                 for (let i = 0; i < 2; i++) {
                     container.appendChild(buatBukti(gambar[i]));
                 }
 
 
-                // ==============================
                 // GAMBAR KETIGA + OVERLAY
-                // ==============================
-
                 const wrapper = document.createElement("div");
 
                 wrapper.className =
@@ -615,19 +579,13 @@
             }
 
 
-            // ==============================
             // PREVIEW GAMBAR
-            // ==============================
-
             function openImagePreview(src) {
                 window.open(src, "_blank", "noopener");
             }
 
 
-            // ==============================
             // TUTUP DETAIL
-            // ==============================
-
             function closeDetail() {
 
                 document
@@ -636,10 +594,7 @@
 
             }
 
-            // ==============================
             // FILTER STATUS & PENCARIAN
-            // ==============================
-
             function filterData() {
 
                 const selectedStatus = filterStatus.value;

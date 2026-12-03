@@ -147,29 +147,12 @@
 
                 <tr class="text-sm font-bold text-gray-800">
 
-                    <th class="px-6 py-4">
-                        No.
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Tanggal Pendaftaran
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Nama Organisasi
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Alamat
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Jenis
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Aksi
-                    </th>
+                    <th class="px-6 py-4">No.</th>
+                    <th class="px-6 py-4 text-center">Tanggal Pendaftaran</th>
+                    <th class="px-6 py-4 text-center">Nama Organisasi</th>
+                    <th class="px-6 py-4 text-center">Alamat</th>
+                    <th class="px-6 py-4 text-center">Jenis</th>
+                    <th class="px-6 py-4 text-center">Aksi</th>
 
                 </tr>
 
@@ -221,29 +204,12 @@
 
                 <tr class="text-sm font-bold text-gray-800 text-center">
 
-                    <th class="px-6 py-2">
-                        No.
-                    </th>
-
-                    <th class="px-2 py-4 text-center">
-                        Nama Donatur
-                    </th>
-
-                    <th class="px-2 py-4 text-center">
-                        Email
-                    </th>
-
-                    <th class="px-2 py-4 text-center">
-                        Kontak
-                    </th>
-
-                    <th class="px-2 py-4 text-center">
-                        Kota
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Jenis
-                    </th>
+                    <th class="px-6 py-2">No.</th>
+                    <th class="px-2 py-4 text-center">Nama Donatur</th>
+                    <th class="px-2 py-4 text-center">Email</th>
+                    <th class="px-2 py-4 text-center">Kontak</th>
+                    <th class="px-2 py-4 text-center">Kota</th>
+                    <th class="px-6 py-4 text-center">Jenis</th>
 
                 </tr>
 

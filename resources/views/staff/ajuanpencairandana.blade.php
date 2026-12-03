@@ -75,16 +75,10 @@
         </div>
 
 
-        <!-- ====================================== -->
         <!-- GRID UTAMA 2 KOLOM -->
-        <!-- ====================================== -->
-
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
 
-            <!-- ====================================== -->
             <!-- KOLOM KIRI -->
-            <!-- ====================================== -->
-
             <div class="flex flex-col gap-6 w-full min-w-0">
 
                 <!-- CARD INFORMASI PENGAJUAN -->
@@ -158,11 +152,7 @@
                 </div>
                 <!-- END CARD INFORMASI PENGAJUAN -->
 
-
-                <!-- ====================================== -->
                 <!-- SECTION AKSI DI BAWAH CARD KIRI -->
-                <!-- ====================================== -->
-
                 <section id="aksiPengajuan" class="hidden w-full">
 
                     <div class="grid grid-cols-3 gap-4 w-full">
@@ -201,11 +191,7 @@
             </div>
             <!-- END KOLOM KIRI -->
 
-
-            <!-- ====================================== -->
             <!-- KOLOM KANAN: LAMPIRAN -->
-            <!-- ====================================== -->
-
             <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 w-full min-w-0">
 
                 <div class="bg-rangkul-green text-white text-center py-3 font-semibold text-lg">
@@ -320,11 +306,7 @@
         ditolak: { label: 'Ditolak', className: 'text-rangkul-red' }
     };
 
-
-    // ==========================================
     // DATA PENGAJUAN
-    // ==========================================
-
     function renderBukti(attachment) {
 
         const preview = document.getElementById('buktiPreview');
@@ -431,11 +413,7 @@
 
     }
 
-
-    // ==========================================
     // ELEMENT
-    // ==========================================
-
     const btnSetujui = document.getElementById('btnSetujui');
 
     const btnTolak = document.getElementById('btnTolak');
@@ -447,11 +425,7 @@
     const alasanTolak = document.getElementById('alasanTolak');
     const warningAlasan = document.getElementById('warningAlasan');
 
-
-    // ==========================================
     // FUNGSI TOAST NOTIFIKASI
-    // ==========================================
-
     function showToast(message, type) {
 
         const toast = document.getElementById('toast');
@@ -489,22 +463,14 @@
 
     }
 
-
-    // ==========================================
     // TOMBOL SETUJUI
-    // ==========================================
-
     btnSetujui.addEventListener('click', function () {
 
         verifikasiBukti({ status: 'diterima' });
 
     });
 
-
-    // ==========================================
     // TOMBOL TOLAK
-    // ==========================================
-
     btnTolak.addEventListener('click', function () {
 
         // Reset form
@@ -517,11 +483,7 @@
 
     });
 
-
-    // ==========================================
     // BATAL PENOLAKAN
-    // ==========================================
-
     btnBatalTolak.addEventListener('click', function () {
 
         modalTolak.classList.add('hidden');
@@ -532,11 +494,7 @@
 
     });
 
-
-    // ==========================================
     // KONFIRMASI PENOLAKAN
-    // ==========================================
-
     btnConfirmTolak.addEventListener('click', function () {
 
         const alasan = alasanTolak.value.trim();
@@ -561,11 +519,7 @@
 
     });
 
-
-    // ==========================================
     // HILANGKAN WARNING SAAT MULAI MENGETIK
-    // ==========================================
-
     alasanTolak.addEventListener('input', function () {
 
         if (alasanTolak.value.trim() !== '') {
@@ -574,11 +528,7 @@
 
     });
 
-
-    // ==========================================
     // KLIK DI LUAR MODAL
-    // ==========================================
-
     window.addEventListener('click', function (event) {
 
         if (event.target === modalTolak) {

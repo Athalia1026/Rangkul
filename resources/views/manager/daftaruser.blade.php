@@ -147,34 +147,16 @@
 
                 <tr class="text-sm font-bold text-gray-800">
 
-                    <th class="px-6 py-4">
-                        No.
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Tanggal Pendaftaran
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Nama Organisasi
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Alamat
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Jenis
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Aksi
-                    </th>
-
+                    <th class="px-6 py-4"> No. </th>
+                    <th class="px-6 py-4 text-center"> Tanggal Pendaftaran </th>
+                    <th class="px-6 py-4 text-center"> Organisasi </th>
+                    <th class="px-6 py-4 text-center"> Alamat </th>
+                    <th class="px-6 py-4 text-center"> Jenis </th>
+                    <th class="px-6 py-4 text-center"> Aksi </th>
+                
                 </tr>
 
             </thead>
-
 
             <tbody
                 id="dataOrganisasi"
@@ -221,29 +203,12 @@
 
                 <tr class="text-sm font-bold text-gray-800 text-center">
 
-                    <th class="px-6 py-2">
-                        No.
-                    </th>
-
-                    <th class="px-2 py-4 text-center">
-                        Nama Donatur
-                    </th>
-
-                    <th class="px-2 py-4 text-center">
-                        Email
-                    </th>
-
-                    <th class="px-2 py-4 text-center">
-                        Kontak
-                    </th>
-
-                    <th class="px-2 py-4 text-center">
-                        Kota
-                    </th>
-
-                    <th class="px-6 py-4 text-center">
-                        Jenis
-                    </th>
+                    <th class="px-6 py-2"> No. </th>
+                    <th class="px-2 py-4 text-center"> Nama Donatur </th>
+                    <th class="px-2 py-4 text-center"> Email </th>
+                    <th class="px-2 py-4 text-center"> Kontak </th>
+                    <th class="px-2 py-4 text-center"> Kota </th>
+                    <th class="px-6 py-4 text-center"> Jenis </th>
 
                 </tr>
 
@@ -362,7 +327,7 @@
         `).join('') : barisKosong('Belum ada data donatur.');
     }
 
-    // Jenis hanya menyaring organisasi; pencarian berlaku untuk kedua tabel.
+    //  hanya menyaring organisasi; pencarian berlaku untuk kedua tabel.
     function filterData() {
         const selectedJenis = filterJenis.value.toLowerCase();
         const searchValue = searchInput.value.toLowerCase();

@@ -47,9 +47,11 @@
     @include('staff.layouts.navbar')
 
     <!-- TOAST NOTIFIKASI -->
-    <div id="toast" class="hidden fixed top-5 right-5 z-50 flex items-center gap-3 px-5 py-3 rounded-xl shadow-lg border text-sm font-semibold transition-all">
-        <span id="toast-icon">✓</span>
-        <span id="toast-text">Pesan</span>
+    <div id="toast" class="hidden fixed top-5 right-5 z-50 px-5 py-3 rounded-xl shadow-lg border text-sm font-semibold transition-all">
+        <div class="flex items-center gap-3">
+            <span id="toast-icon">✓</span>
+            <span id="toast-text">Pesan</span>
+        </div>
     </div>
 
     <!-- MAIN CONTENT -->
@@ -325,12 +327,10 @@
 
     </main>
 
-
-    <!-- ======================================================== -->
     <!-- MODAL 1: SETUJUI PENDAFTARAN (FRAME 376.PNG)            -->
-    <!-- ======================================================== -->
-    <div id="modal-setujui" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-xs">
-        <div class="bg-white rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl space-y-6 animate-in fade-in zoom-in-95">
+    <div id="modal-setujui" class="hidden fixed inset-0 z-50 p-4 bg-black/40 backdrop-blur-xs">
+        <div class="flex items-center justify-center min-h-full">
+            <div class="bg-white rounded-3xl p-8 max-w-sm w-full text-center shadow-2xl space-y-6 animate-in fade-in zoom-in-95">
 
             <!-- Lingkaran Hijau Centang -->
             <div class="w-16 h-16 rounded-full bg-rangkul-green text-white flex items-center justify-center mx-auto text-2xl shadow-sm">
@@ -361,15 +361,14 @@
                 </button>
             </div>
 
+            </div>
         </div>
     </div>
 
-
-    <!-- ======================================================== -->
     <!-- MODAL 2: TOLAK PENDAFTARAN (FRAME 376-1.PNG)            -->
-    <!-- ======================================================== -->
-    <div id="modal-tolak" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-xs">
-        <div class="bg-white rounded-3xl p-8 max-w-md w-full shadow-2xl space-y-5 text-center animate-in fade-in zoom-in-95">
+    <div id="modal-tolak" class="hidden fixed inset-0 z-50 p-4 bg-black/40 backdrop-blur-xs">
+        <div class="flex items-center justify-center min-h-full">
+            <div class="bg-white rounded-3xl p-8 max-w-md w-full shadow-2xl space-y-5 text-center animate-in fade-in zoom-in-95">
 
             <!-- Ikon Segitiga Merah Peringatan -->
             <div class="text-rangkul-red text-5xl">
@@ -416,13 +415,12 @@
                 </button>
             </div>
 
+            </div>
         </div>
     </div>
 
 
-    <!-- ======================================================== -->
     <!-- JAVASCRIPT MODAL & AKSI                                  -->
-    <!-- ======================================================== -->
     <script>
         const { request, escapeHtml } = window.RangkulAdmin;
         const organizationId = @json($organizationId);
@@ -434,10 +432,7 @@
             ditolak: { label: 'Ditolak', className: 'text-rangkul-red' }
         };
 
-        // ==========================
         // DATA PENDAFTARAN
-        // ==========================
-
         function setText(id, value) {
             document.getElementById(id).textContent = value ?? '-';
         }
@@ -591,10 +586,10 @@
 
             if (type === 'success') {
                 icon.textContent = '✓';
-                toast.className = 'fixed top-5 right-5 z-50 flex items-center gap-3 px-5 py-3 rounded-xl shadow-lg border text-sm font-semibold bg-emerald-50 text-emerald-800 border-emerald-300 transition-all';
+                toast.className = 'fixed top-5 right-5 z-50 px-5 py-3 rounded-xl shadow-lg border text-sm font-semibold bg-emerald-50 text-emerald-800 border-emerald-300 transition-all';
             } else {
                 icon.textContent = '⚠️';
-                toast.className = 'fixed top-5 right-5 z-50 flex items-center gap-3 px-5 py-3 rounded-xl shadow-lg border text-sm font-semibold bg-red-50 text-red-800 border-red-300 transition-all';
+                toast.className = 'fixed top-5 right-5 z-50 px-5 py-3 rounded-xl shadow-lg border text-sm font-semibold bg-red-50 text-red-800 border-red-300 transition-all';
             }
 
             toast.classList.remove('hidden');

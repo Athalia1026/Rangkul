@@ -6,10 +6,8 @@
     <x-auth-session-guard />
     <title>Detail Pengajuan</title>
 
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
     <script>
@@ -178,24 +176,26 @@
         </div>
 
         <!-- Tombol Aksi di Bawah -->
-        <div id="aksiPengajuan" class="hidden w-full md:w-1/2 md:pr-4 flex flex-col sm:flex-row gap-3 mt-6">
+        <div id="aksiPengajuan" class="hidden w-full md:w-1/2 md:pr-4">
+            <div class="flex flex-col sm:flex-row gap-3 mt-6">
 
-            <!-- SETUJUI -->
-            <button
-                id="btnSetujui"
-                class="flex-1 min-h-12 bg-rangkul-green hover:bg-green-900 text-white font-semibold px-5 py-3 rounded-lg shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rangkul-green focus-visible:ring-offset-2 disabled:opacity-60"
-            >
-                <span id="btnSetujuiLabel">Setujui</span>
-            </button>
+                <!-- SETUJUI -->
+                <button
+                    id="btnSetujui"
+                    class="flex-1 min-h-12 bg-rangkul-green hover:bg-green-900 text-white font-semibold px-5 py-3 rounded-lg shadow-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rangkul-green focus-visible:ring-offset-2 disabled:opacity-60"
+                >
+                    <span id="btnSetujuiLabel">Setujui</span>
+                </button>
 
-            <!-- TOLAK -->
-            <button
-                id="btnTolak"
-                class="flex-1 min-h-12 bg-rangkul-red hover:bg-red-900 text-white font-semibold px-5 py-3 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rangkul-red focus-visible:ring-offset-2 disabled:opacity-60"
-            >
-                Tolak
-            </button>
+                <!-- TOLAK -->
+                <button
+                    id="btnTolak"
+                    class="flex-1 min-h-12 bg-rangkul-red hover:bg-red-900 text-white font-semibold px-5 py-3 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rangkul-red focus-visible:ring-offset-2 disabled:opacity-60"
+                >
+                    Tolak
+                </button>
 
+            </div>
         </div>
 
         @if ($isStaffReview)
@@ -211,15 +211,14 @@
 
     </div>
 
-    <!-- ====================================== -->
     <!-- POPUP KONFIRMASI TOLAK -->
-    <!-- ====================================== -->
 
     <div
         id="modalTolak"
-        class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden"
+        class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden"
     >
-        <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-2xl w-full mx-4">
+        <div class="flex items-center justify-center min-h-full">
+            <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-2xl w-full mx-4">
 
             <!-- ICON WARNING -->
             <div class="flex justify-center mb-4">
@@ -283,75 +282,71 @@
 
             </div>
 
+            </div>
         </div>
     </div>
 
-    <!-- ====================================== -->
     <!-- ALERT ALASAN BELUM DIISI -->
-    <!-- ====================================== -->
-
     <div
         id="alertAlasan"
-        class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-[60] hidden"
+        class="fixed inset-0 bg-black bg-opacity-50 z-[60] hidden"
     >
-        <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md w-full mx-4 text-center">
-
-            <div class="flex justify-center mb-4">
-                <div class="text-rangkul-red text-5xl">
-                    <i class="fa-solid fa-circle-exclamation"></i>
+        <div class="flex items-center justify-center min-h-full">
+            <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md w-full mx-4 text-center">
+                <div class="flex justify-center mb-4">
+                    <div class="text-rangkul-red text-5xl">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                    </div>
                 </div>
+
+                <h2 id="alertAlasanJudul" class="text-2xl font-bold text-gray-900 mb-3">
+                    Alasan Belum Diisi
+                </h2>
+
+                <p id="alertAlasanPesan" class="text-gray-600 text-base">
+                    Silakan isi alasan penolakan terlebih dahulu
+                    sebelum melanjutkan.
+                </p>
+
+                <button
+                    id="btnTutupAlert"
+                    class="mt-6 px-8 py-3 bg-gray-600 hover:bg-green-900 text-white font-bold rounded-xl transition shadow-md"
+                >
+                    Mengerti
+                </button>
             </div>
-
-            <h2 id="alertAlasanJudul" class="text-2xl font-bold text-gray-900 mb-3">
-                Alasan Belum Diisi
-            </h2>
-
-            <p id="alertAlasanPesan" class="text-gray-600 text-base">
-                Silakan isi alasan penolakan terlebih dahulu
-                sebelum melanjutkan.
-            </p>
-
-            <button
-                id="btnTutupAlert"
-                class="mt-6 px-8 py-3 bg-gray-600 hover:bg-green-900 text-white font-bold rounded-xl transition shadow-md"
-            >
-                Mengerti
-            </button>
-
         </div>
     </div>
 
-    <!-- ====================================== -->
     <!-- ALERT BERHASIL DITOLAK -->
-    <!-- ====================================== -->
 
     <div
         id="alertTolakBerhasil"
-        class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-[60] hidden"
+        class="fixed inset-0 bg-black bg-opacity-50 z-[60] hidden"
     >
-        <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md w-full mx-4 text-center">
-
-            <div class="flex justify-center mb-4">
-                <div class="text-rangkul-green text-5xl">
-                    <i class="fa-solid fa-circle-check"></i>
+        <div class="flex items-center justify-center min-h-full">
+            <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md w-full mx-4 text-center">
+                <div class="flex justify-center mb-4">
+                    <div class="text-rangkul-green text-5xl">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
                 </div>
+
+                <h2 class="text-2xl font-bold text-gray-900 mb-3">
+                    Pengajuan Ditolak
+                </h2>
+
+                <p class="text-gray-600 text-base">
+                    Permohonan pencairan dana berhasil ditolak.
+                </p>
+
+                <button
+                    id="btnTutupAlertTolak"
+                    class="mt-6 px-8 py-3 bg-rangkul-green hover:bg-green-900 text-white font-bold rounded-xl transition shadow-md"
+                >
+                    Mengerti
+                </button>
             </div>
-
-            <h2 class="text-2xl font-bold text-gray-900 mb-3">
-                Pengajuan Ditolak
-            </h2>
-
-            <p class="text-gray-600 text-base">
-                Permohonan pencairan dana berhasil ditolak.
-            </p>
-
-            <button
-                id="btnTutupAlertTolak"
-                class="mt-6 px-8 py-3 bg-rangkul-green hover:bg-green-900 text-white font-bold rounded-xl transition shadow-md"
-            >
-                Mengerti
-            </button>
-
         </div>
     </div>
 
@@ -373,10 +368,7 @@
             ditolak: { label: 'Ditolak', className: 'text-rangkul-red' }
         };
 
-        // ==========================
         // DATA PENGAJUAN
-        // ==========================
-
         function renderBukti(attachment) {
 
             const preview = document.getElementById('buktiPreview');
@@ -487,10 +479,7 @@
             });
         }
 
-        // ==========================
         // POPUP PERINGATAN / GAGAL
-        // ==========================
-
         const alertAlasan = document.getElementById('alertAlasan');
         const btnTutupAlert = document.getElementById('btnTutupAlert');
         const alertAlasanJudul = document.getElementById('alertAlasanJudul');
@@ -504,10 +493,7 @@
             alertAlasan.classList.remove('hidden');
         }
 
-        // ==========================
         // POPUP SETUJUI
-        // ==========================
-
         const btnSetujui = document.getElementById('btnSetujui');
 
         // Staff forwards a checked application; the manager makes the final decision.
@@ -526,10 +512,7 @@
 
         });
 
-        // ==========================
         // POPUP TOLAK
-        // ==========================
-
         const btnTolak = document.getElementById('btnTolak');
         const modalTolak = document.getElementById('modalTolak');
         const btnBatalTolak = document.getElementById('btnBatalTolak');
@@ -588,10 +571,7 @@
             loadPengajuan();
         });
 
-        // ==========================
         // KLIK DI LUAR POPUP
-        // ==========================
-
         window.addEventListener('click', (e) => {
 
         if (e.target === modalTolak) {

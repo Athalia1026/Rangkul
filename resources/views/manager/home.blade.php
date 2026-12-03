@@ -272,30 +272,12 @@
                     </colgroup>
                     <thead>
                         <tr class="text-black text-sm border-b text-center">
-                            <th class="px-2 py-4 font-bold">
-                                No.
-                            </th>
-
-                            <th class="px-2 py-4 font-bold">
-                                Tanggal Pengajuan
-                            </th>
-
-                            <th class="px-3 py-4 font-bold">
-                                Nama Organisasi
-                            </th>
-
-                            <th class="px-3 py-4 font-bold">
-                                Staff Verifikator
-                            </th>
-
-                            <th class="px-3 py-4 font-bold">
-                                Nominal Dana
-                            </th>
-
-                            <th class="px-2 py-4 font-bold">
-                                Aksi
-                            </th>
-
+                            <th class="px-2 py-4 font-bold"> No. </th>
+                            <th class="px-2 py-4 font-bold"> Tanggal Pengajuan </th>
+                            <th class="px-3 py-4 font-bold"> Organisasi </th>
+                            <th class="px-3 py-4 font-bold"> Verifikator </th>
+                            <th class="px-3 py-4 font-bold"> Nominal Dana </th>
+                            <th class="px-2 py-4 font-bold"> Aksi </th>
                         </tr>
 
                     </thead>
@@ -320,7 +302,7 @@
 
         <section class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
             <div class="bg-rangkul-green text-white px-6 py-4 flex items-center gap-2">
-                <span>🏦</span>
+                <span>📒</span>
                 <h2 class="font-bold">Status Transfer Dana</h2>
             </div>
 
@@ -369,7 +351,7 @@
                         <tr class="text-black text-sm border-b text-center">
                             <th class="px-2 py-4 font-bold">No.</th>
                             <th class="px-2 py-4 font-bold">Tanggal Unggah</th>
-                            <th class="px-3 py-4 font-bold">Nama Organisasi</th>
+                            <th class="px-3 py-4 font-bold">Organisasi</th>
                             <th class="px-3 py-4 font-bold">Kampanye</th>
                             <th class="px-3 py-4 font-bold">Verifikator</th>
                             <th class="px-3 py-4 font-bold">Nominal</th>
